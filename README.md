@@ -161,3 +161,12 @@ properties (transform, opacity, filter).
 A background task runs every second. It keeps the overlays above other always-on-top
 windows (such as the taskbar), keeps them in position across monitor changes, follows
 the camera and saves the settings.
+
+## Contributing
+
+Ideas and bug reports are welcome: please [open an issue](https://github.com/alexandrebfaust/ringlight/issues)
+describing what you'd like to see, and we'll take it from there.
+
+## License
+
+[MIT](LICENSE)
